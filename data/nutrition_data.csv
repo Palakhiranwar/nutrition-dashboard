@@ -1,0 +1,106 @@
+﻿Date,Meal_Type,Food_Item,Quantity,Calories,Iron-mg,Protein_g
+01-02-2026,Breakfast,Poha,1,320,2.5,6
+01-02-2026,Lunch,roti,3,300,0.7,4
+01-02-2026,Lunch,Dal,1,220,3.3,12
+01-02-2026,Dinner,Paneer,1,400,4.5,15
+01-02-2026,Dinner,Rice,1,200,0.4,4
+01-02-2026,Bedtime-snacks,Milk,1,150,0.1,8
+02-02-2026,Breakfast,Shake,1,250,1.2,8
+02-02-2026,Lunch,Roti ,4,400,0.9,5
+02-02-2026,Lunch,Paalak Paneer,1,400,4.5,15
+02-02-2026,Dinner,Rice ,1,200,0.4,4
+02-02-2026,Dinner,Dal,1,220,3.3,12
+03-02-2026,Breakfast,Shake,1,250,1.2,8
+03-02-2026,Lunch,Rice,1,200,0.4,4
+03-02-2026,Lunch,Dal,1,220,3.3,12
+03-02-2026,Snacks,Apple,1,95,0.3,0
+04-02-2026,Breakfast,Poha,1,320,2.5,6
+04-02-2026,Lunch,roti,3,300,0.7,4
+04-02-2026,Lunch,Dal,1,220,3.3,12
+04-02-2026,Dinner,Paneer,1,400,4.5,15
+04-02-2026,Dinner,Rice,1,200,0.4,4
+04-02-2026,Bedtime-snacks,Milk,1,150,0.1,8
+05-02-2026,Breakfast,Shake,1,250,1.2,8
+05-02-2026,Lunch,Rice,1,200,0.4,4
+05-02-2026,Lunch,Dal,1,220,3.3,12
+05-02-2026,Dinner,Rice,1,200,0.4,4
+05-02-2026,Dinner,Paneer,1,400,4.5,15
+06-02-2026,Breakfast,Shake,1,250,1.2,8
+06-02-2026,Lunch,Rice,1,200,0.4,4
+06-02-2026,Lunch,Dal,1,220,3.3,12
+06-02-2026,Dinner,Rice,1,200,0.4,4
+06-02-2026,Dinner,Paneer,1,400,4.5,15
+07-02-2026,Lunch,Roti,3,300,0.7,4
+07-02-2026,Lunch,Dal,1,220,3.3,12
+07-02-2026,Snacks,Banana,1,105,0.4,1
+07-02-2026,Dinner,Chole,1,280,4,14
+07-02-2026,Dinner,Rice,1,200,0.4,4
+08-02-2026,Breakfast,Poha,1,320,2.5,6
+08-02-2026,Lunch,roti,3,300,0.7,4
+08-02-2026,Lunch,Dal,1,220,3.3,12
+08-02-2026,Dinner,Paneer,1,400,4.5,15
+08-02-2026,Dinner,Rice,1,200,0.4,4
+08-02-2026,Bedtime-snacks,Milk,1,150,0.1,8
+09-02-2026,Breakfast,Upma,1,250,1.5,5
+09-02-2026,Lunch,Roti,3,300,0.7,4
+09-02-2026,Lunch,Paalak ,1,90,2.7,3
+09-02-2026,Dinner,Khichdi,1,220,2,7
+10-02-2026,Breakfast,Idli,3,225,0.45,6
+10-02-2026,Lunch,Khichdi,1,220,2,7
+10-02-2026,Lunch,Paneer,1,400,4.5,15
+10-02-2026,Dinner,Roti,3,300,0.7,4
+10-02-2026,Dinner,Dal,1,220,3.3,12
+11-02-2026,Breakfast,Upma,1,250,1.5,5
+11-02-2026,Lunch,Roti,3,300,0.7,4
+11-02-2026,Lunch,Paalak ,1,90,2.7,3
+11-02-2026,Dinner,Khichdi,1,220,2,7
+12-02-2026,Lunch,Roti,3,300,0.7,4
+12-02-2026,Lunch,Dal,1,220,3.3,12
+12-02-2026,Snacks,Banana,1,105,0.4,1
+12-02-2026,Dinner,Chole,1,280,4,14
+12-02-2026,Dinner,Rice,1,200,0.4,4
+12-02-2026,Bedtime-snacks,Milk,1,150,0.1,8
+13-02-2026,Breakfast,Shake,1,250,1.2,8
+13-02-2026,Lunch,Roti ,4,400,0.9,5
+13-02-2026,Lunch,Paalak Paneer,1,400,4.5,15
+13-02-2026,Dinner,Rice ,1,200,0.4,4
+13-02-2026,Dinner,Dal,1,220,3.3,12
+14-02-2026,Lunch,Roti,3,300,0.7,4
+14-02-2026,Lunch,Dal,1,220,3.3,12
+14-02-2026,Snacks,Banana,1,105,0.4,1
+14-02-2026,Dinner,Chole,1,280,4,14
+14-02-2026,Dinner,Rice,1,200,0.4,4
+15-02-2026,Breakfast,Poha,1,320,2.5,6
+15-02-2026,Lunch,roti,3,300,0.7,4
+15-02-2026,Lunch,Dal,1,220,3.3,12
+15-02-2026,Dinner,Paneer,1,400,4.5,15
+15-02-2026,Dinner,Rice,1,200,0.4,4
+15-02-2026,Bedtime-snacks,Milk,1,150,0.1,8
+16-02-2026,Breakfast,Upma,1,250,1.5,5
+16-02-2026,Lunch,Roti,3,300,0.7,4
+16-02-2026,Lunch,Paalak ,1,90,2.7,3
+16-02-2026,Dinner,Khichdi,1,220,2,7
+17-02-2026,Lunch,Roti,3,300,0.7,4
+17-02-2026,Lunch,Dal,1,220,3.3,12
+17-02-2026,Snacks,Banana,1,105,0.4,1
+17-02-2026,Dinner,Chole,1,280,4,14
+17-02-2026,Dinner,Rice,1,200,0.4,4
+17-02-2026,Bedtime-snacks,Milk,1,150,0.1,8
+18-02-2026,Breakfast,Poha,1,320,2.5,6
+18-02-2026,Lunch,roti,3,300,0.7,4
+18-02-2026,Lunch,Dal,1,220,3.3,12
+18-02-2026,Dinner,Paneer,1,400,4.5,15
+18-02-2026,Dinner,Rice,1,200,0.4,4
+18-02-2026,Bedtime-snacks,Milk,1,150,0.1,8
+19-02-2026,Breakfast,Shake,1,250,1.2,8
+19-02-2026,Lunch,Dal,1,220,3.3,12
+19-02-2026,Lunch,Roti,3,300,0.7,4
+19-02-2026,Dinner,Rice,1,200,0.4,4
+19-02-2026,Dinner,Dal,1,220,3.3,12
+19-02-2026,Bedtime-snacks,Dates,2,46,0.2,0.4
+20-02-2026,Breakfast,Shake,1,250,1.2,8
+20-02-2026,Lunch,Salad,1,80,1.2,2
+20-02-2026,Snacks,Apple,1,95,0.3,0
+20-02-2026,Dinner,Rice,1,200,0.4,4
+20-02-2026,Dinner,Dal,1,220,3.3,12
+20-02-2026,Bedtime-snacks,Milk,1,150,0.1,8
